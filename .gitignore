@@ -1,8 +1,25 @@
-﻿projekt SO.txt
-Projekty_SO_2026-2027_wytyczne_v01.pdf
+﻿# Pliki IDE
 .vs/
+
+# Katalogi wyjściowe kompilacji
 build/
 bin/
+
+# Pliki binarne i obiektowe
 *.o
 *.out
 *.exe
+/dyrektor
+/dostawca
+/pracownik
+/kierowca
+
+# Pliki generowane podczas działania symulacji
+symulacja.log
+magazyn_stan.dat
+
+# Pliki pomocnicze
+projekt SO.txt
+Zrzut ekranu 2026-11-24 235859.png
+Projekty_SO_2026-2027_wytyczne_v01.pdf
+SO_proj_stac_2026_2027_v02.pdf
